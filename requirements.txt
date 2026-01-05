@@ -1,0 +1,27 @@
+# Core Framework
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-community>=0.3.0
+langchain-openai>=0.2.0
+langchain-text-splitters>=0.3.0
+langchain-experimental>=0.3.0
+langchain-huggingface>=0.1.0
+
+# Web App Interface
+streamlit>=1.38.0
+
+# Data Manipulation & Visualization
+pandas>=2.2.0
+matplotlib>=3.9.0
+
+# Machine Learning & Vector Stores
+# Note: faiss-cpu builds can sometimes be tricky on Py3.12 on Windows. 
+# If this fails, try "pip install faiss-cpu --no-cache"
+faiss-cpu>=1.8.0
+sentence-transformers>=3.0.0
+
+# Utilities & Infrastructure
+langsmith>=0.1.0
+pydantic>=2.8.0
+python-dotenv>=1.0.1
+requests>=2.32.0
